@@ -1,19 +1,4 @@
 {
-  "qdrant": {
-    "engine": "qd-int8",
-    "build": {},
-    "metrics": {
-      "load_s": 8.4,
-      "build_s": 13.1,
-      "disk_mb": 755.0,
-      "live_rows": 95000,
-      "indexed": 95000,
-      "segments": 2,
-      "status": "green",
-      "mem_mb": 373.5
-    },
-    "ts": "2026-12-07 09:50:29"
-  },
   "faiss": {
     "engine": "faiss-ivfpq",
     "build": {
@@ -48,5 +33,20 @@
       "mem_mb": 1031.2
     },
     "ts": "2026-12-07 10:07:50"
+  },
+  "qdrant": {
+    "engine": "qd-int8",
+    "build": {},
+    "metrics": {
+      "load_s": 8.5,
+      "build_s": 15.0,
+      "disk_mb": 755.0,
+      "live_rows": 95000,
+      "indexed": 95000,
+      "segments": 2,
+      "status": "green",
+      "mem_mb": 381.0
+    },
+    "ts": "2026-12-07 10:48:51"
   }
 }
