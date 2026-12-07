@@ -1,32 +1,52 @@
 {
-  "pg": {
-    "engine": "pg-hnsw",
-    "build": {},
-    "metrics": {
-      "load_s": 0.0,
-      "build_s": 120.5,
-      "plan_uses_index": true,
-      "table_mb": 380.8,
-      "index_mb": 371.1,
-      "live_rows": 95000,
-      "dead_rows": 0,
-      "mem_mb": 929.1
-    },
-    "ts": "2026-12-07 09:04:35"
-  },
   "qdrant": {
     "engine": "qd-int8",
     "build": {},
     "metrics": {
-      "load_s": 8.6,
-      "build_s": 15.0,
+      "load_s": 8.4,
+      "build_s": 13.1,
       "disk_mb": 755.0,
       "live_rows": 95000,
       "indexed": 95000,
       "segments": 2,
       "status": "green",
-      "mem_mb": 300.4
+      "mem_mb": 373.5
     },
-    "ts": "2026-12-07 09:06:34"
+    "ts": "2026-12-07 09:50:29"
+  },
+  "faiss": {
+    "engine": "faiss-ivfpq",
+    "build": {
+      "nlist": "300",
+      "m": "48"
+    },
+    "metrics": {
+      "load_s": 0.0,
+      "build_s": 14.0,
+      "plan_uses_index": true,
+      "index_mb": 6.0,
+      "refine_mb": 278.3,
+      "file_mb": 285.0,
+      "live_rows": 95000,
+      "dead_rows": 0,
+      "code_bytes": 48,
+      "mem_mb": null
+    },
+    "ts": "2026-12-07 09:57:59"
+  },
+  "pg": {
+    "engine": "pg-hnsw",
+    "build": {},
+    "metrics": {
+      "load_s": 0.0,
+      "build_s": 120.6,
+      "plan_uses_index": true,
+      "table_mb": 395.6,
+      "index_mb": 371.1,
+      "live_rows": 95000,
+      "dead_rows": 0,
+      "mem_mb": 1031.2
+    },
+    "ts": "2026-12-07 10:07:50"
   }
 }
